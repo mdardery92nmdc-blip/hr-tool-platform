@@ -1,0 +1,47 @@
+services:
+  - type: web
+    name: hr-tool-platform
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: LOG_LEVEL
+        value: INFO
+      - key: TEMP_DIR
+        value: /tmp/hr_tool_uploads
+      - key: MAX_UPLOAD_MB
+        value: "25"
+      - key: MAX_PDF_PAGES
+        value: "1000"
+      - key: MAX_OCR_FILES
+        value: "20"
+      - key: OCR_DPI
+        value: "250"
+      - key: MAIL_USERNAME
+        sync: false
+      - key: MAIL_PASSWORD
+        sync: false
+      - key: MAIL_FROM
+        sync: false
+      - key: MAIL_FROM_NAME
+        value: HR Operations
+      - key: MAIL_SERVER
+        sync: false
+      - key: MAIL_PORT
+        value: "587"
+      - key: MAIL_STARTTLS
+        value: "true"
+      - key: MAIL_SSL_TLS
+        value: "false"
+      - key: MAIL_USE_CREDENTIALS
+        value: "true"
+      - key: MAIL_VALIDATE_CERTS
+        value: "true"
+      - key: MAIL_SUBJECT
+        value: HR Operations Notification
+      - key: MAIL_SEND_DELAY_SECONDS
+        value: "0"

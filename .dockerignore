@@ -1,0 +1,15 @@
+.git
+.gitignore
+.env
+.venv
+venv
+__pycache__
+*.py[cod]
+.pytest_cache
+.idea
+.vscode
+.DS_Store
+tests
+static/temp_uploads/*
+!static/temp_uploads/.gitkeep
+HR_Tool_Platform_*.zip

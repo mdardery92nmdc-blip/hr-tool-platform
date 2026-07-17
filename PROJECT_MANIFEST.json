@@ -1,0 +1,172 @@
+[
+  {
+    "path": ".env.example",
+    "bytes": 418,
+    "sha256": "54f01c889f425e820cb2e43b961e55311900806aad2c65567693778c25bb79cc"
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 134,
+    "sha256": "6dfeb521fa8b8dd2d1e792a66e790d81c0edb0d5ab4a7c4c101522e0dbb89aed"
+  },
+  {
+    "path": "CODE_REVIEW.md",
+    "bytes": 1620,
+    "sha256": "7fbdc85b10ad5cb9d48a49502be65023310813d6290dd2f5208006e31798b4ec"
+  },
+  {
+    "path": "README.md",
+    "bytes": 1148,
+    "sha256": "bab020dc4c3363edbefe31621fe5a1e7a37466b90453d97e302b9a57a969a075"
+  },
+  {
+    "path": "config.py",
+    "bytes": 2426,
+    "sha256": "f8331c1f6ab30570cb4fd540031a0a8f3f3b1ab5255ea7b94389c9e8c9b63665"
+  },
+  {
+    "path": "main.py",
+    "bytes": 1053,
+    "sha256": "11b62f3143007669050dfa8baf572ad91dec175aa419def85c81069822c88a60"
+  },
+  {
+    "path": "requirements-dev.txt",
+    "bytes": 48,
+    "sha256": "b1c730fff5c99e79a03a930bdb247fa76f4879d9d1b68a905e253fded7e057cf"
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 279,
+    "sha256": "395a0f752e5efcbcc5c3667090dcfc109699842a116da5e5cefa926025311582"
+  },
+  {
+    "path": "routers/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "routers/mailer.py",
+    "bytes": 2672,
+    "sha256": "6bafcb462130d924ab9d962da19088eb0147bfcca11abd6345922f2a8813fe1a"
+  },
+  {
+    "path": "routers/pdf_tools.py",
+    "bytes": 2146,
+    "sha256": "7aa505656acaaf314fb2caa1afd6cb450d8187bd6b6a823b0df311629bb11014"
+  },
+  {
+    "path": "routers/timesheet.py",
+    "bytes": 1763,
+    "sha256": "4a7899e345eff6decf592cb15818d79957c1be5b37628d12a7287560f67b427e"
+  },
+  {
+    "path": "routers/views.py",
+    "bytes": 889,
+    "sha256": "cd00c5cd6e382620a858ff76d87bf77d20acb1ac9cad2aea12f6d50dfc231a24"
+  },
+  {
+    "path": "run.bat",
+    "bytes": 46,
+    "sha256": "760428da849f4c1b9d46c92309cfa5fa80c07ff28b85dfe6d69f758198764117"
+  },
+  {
+    "path": "run.sh",
+    "bytes": 62,
+    "sha256": "6ea6eb02a71dc8aa3208dc44aa4755f2084edba6e90408b662d86130133c9d8a"
+  },
+  {
+    "path": "services/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "services/email_service.py",
+    "bytes": 4934,
+    "sha256": "c19ffb52ee041072634d911556fd382602a29cb034527e66e5c7f7873c3346e8"
+  },
+  {
+    "path": "services/file_service.py",
+    "bytes": 2420,
+    "sha256": "573606d89fae71377bfbf427c16a6e1ee86546887a2ac83e94661c18c5738848"
+  },
+  {
+    "path": "services/job_service.py",
+    "bytes": 819,
+    "sha256": "acece0c3d095a65f045c9225152fb8e6772aa36334ce8aeb0058ed3f441cda48"
+  },
+  {
+    "path": "services/ocr_service.py",
+    "bytes": 2827,
+    "sha256": "16b195f198b17d0b8e2599a5a772033fec1604560d47934a0540c96d6abe7fc8"
+  },
+  {
+    "path": "services/pdf_service.py",
+    "bytes": 1890,
+    "sha256": "c7b314ce08cf90b1ad180fc98c7191d71b06f01701dff9a02a976433a4717bf3"
+  },
+  {
+    "path": "static/css/style.css",
+    "bytes": 74,
+    "sha256": "655dfbae3f448980bea83d8226beba597b0410c5a875c75d7261c9e519cbcd16"
+  },
+  {
+    "path": "static/js/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "static/temp_uploads/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "templates/base.html",
+    "bytes": 1189,
+    "sha256": "380a326fb2f0de7e066db97f4b52f85a05c7c5d2dfc3f1f15ac35a5366725e94"
+  },
+  {
+    "path": "templates/bulk_mailer.html",
+    "bytes": 1092,
+    "sha256": "b962ad8fd81e3a485f28dccfad85167445e5eaecd435169881d84cfc2aa30471"
+  },
+  {
+    "path": "templates/dashboard.html",
+    "bytes": 922,
+    "sha256": "d34109894c9c51b37b198af7e4b9729af7033dea0d606a814c45eeaf762767c2"
+  },
+  {
+    "path": "templates/pdf_toolkit.html",
+    "bytes": 1171,
+    "sha256": "879c7e623bb4e36691b7053b4c1fb777c24d1e45d3348f77703a00a8ffcc5fd5"
+  },
+  {
+    "path": "templates/timesheet_ocr.html",
+    "bytes": 645,
+    "sha256": "41a14426b55ed96677ad658ee7c95567ebb5a8ab72fecf294cf2da40947a0754"
+  },
+  {
+    "path": "tests/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "tests/conftest.py",
+    "bytes": 227,
+    "sha256": "9ab48d5405fa7a78131daed9be8db2da0386706f7b6e8aa77ddfd803a3f32ed0"
+  },
+  {
+    "path": "tests/test_app.py",
+    "bytes": 415,
+    "sha256": "8be84691a630a73749b5703916ca5208c7ece02968380ca084e709b58b39bf6e"
+  },
+  {
+    "path": "tests/test_email_service.py",
+    "bytes": 327,
+    "sha256": "b6c13bd7d042ddd08c63be94345aa58d12e568c7f1aad07020ba95230069aae1"
+  },
+  {
+    "path": "tests/test_pdf_service.py",
+    "bytes": 491,
+    "sha256": "0d59f093349d8350b9e03fbfe99a53062fa87d5a63583be51c2a44400c8859e9"
+  }
+]
